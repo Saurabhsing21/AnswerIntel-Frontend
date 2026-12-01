@@ -3,7 +3,7 @@ title: "How to Track Brand Mentions in ChatGPT (Free Method and Tools)"
 description: ChatGPT has no analytics for brands. Here is a free way to track whether it mentions and recommends you, a prompt sheet to copy, and when a paid tool is worth it.
 category: Guide
 date: 2026-11-14
-updated: 2026-12-01
+updated: 2026-12-02
 author: Saurabh Singh
 ---
 
@@ -51,6 +51,10 @@ Ask the same question twice and you often get different lists. One answer tells 
 ### Step 5: Read the pages ChatGPT cited
 
 For every question where a competitor is recommended and you are not, open the pages ChatGPT cited. Those are the pages to get onto, or to compete with. [How ChatGPT decides which brands to recommend](/blog/how-chatgpt-decides-which-brands-to-recommend) explains why, and [why ChatGPT recommends your competitors](/blog/why-chatgpt-recommends-competitors) covers the usual causes.
+
+## How to see, check or monitor brand mentions in ChatGPT
+
+All of these come down to the same thing. To see or check mentions once, ask a few buyer questions in a clean session and read the answers. To monitor mentions, repeat that on a schedule and keep the rates, either in the spreadsheet above or with a tracker. The only difference is how often you repeat it.
 
 ## Free checkers for a one-off look
 
