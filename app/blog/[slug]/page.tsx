@@ -51,6 +51,14 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
               author: { "@type": "Person", name: post.author, ...(AUTHOR_PAGES[post.author] && { url: `${PUBLIC_URL}${AUTHOR_PAGES[post.author]}` }) },
               publisher: { "@id": `${PUBLIC_URL}/#organization` },
             },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Home", item: PUBLIC_URL },
+                { "@type": "ListItem", position: 2, name: "Blog", item: `${PUBLIC_URL}/blog` },
+                { "@type": "ListItem", position: 3, name: post.title, item: url },
+              ],
+            },
             ...(post.faqs.length
               ? [{ "@type": "FAQPage", mainEntity: post.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }]
               : []),
